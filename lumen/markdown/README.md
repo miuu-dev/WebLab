@@ -121,6 +121,12 @@ No es necesario instalar dependencias ni configurar un entorno de desarrollo.
 
 También puedes utilizar la extensión **Live Server** de Visual Studio Code para ejecutar el proyecto mediante un servidor local.
 
+
+# 🌐 Enlace a la Web
+
+Puedes ver el resultado en directo aquí:
+👉 [Lumen](https://miuu-dev.github.io/WebLab/lumen/)
+
 ## 👩‍💻 Autora
 
 **Miuu-Dev**
