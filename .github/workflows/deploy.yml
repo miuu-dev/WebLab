@@ -1,14 +1,19 @@
+
 name: Deploy Multiple Projects
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
+
+  workflow_dispatch:
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+
     permissions:
       contents: write
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -16,7 +21,7 @@ jobs:
       - name: Prepare Public Directory
         run: |
           mkdir -p public
-          # Copiamos cada proyecto a su propia subcarpeta dentro de public
+
           cp -r dashboardVentas public/
           cp -r miPortfolio public/
           cp -r spotifyUIclone public/
@@ -27,4 +32,5 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: public
-          target-folder: .
+          branch: gh-pages
+          clean: true
